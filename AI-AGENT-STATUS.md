@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOCaml
-- **Description:** SigmaOCaml component
+- **Description:** OCaml language support component (declared scaffold; see repository).
 - **Implementation:** Rust — 3 source file(s), ~55 LOC
 - **Language:** rust · **Maturity:** Scaffold
 - **Tests:** `tests/` present · **CI workflows:** 1
