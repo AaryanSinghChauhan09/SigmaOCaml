@@ -20,4 +20,4 @@ cargo fmt --check
 
 ## License
 
-Apache-2.0 (see `LICENSE`).
+GPL-3.0-or-later (see `LICENSE`).
